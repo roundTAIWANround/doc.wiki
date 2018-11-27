@@ -1,4 +1,4 @@
-# Tripool API Document for Mozio
+# Tripool API Document
 
 The Tripool API is organized as [GraphQL][graph-ql]. This API allows you to perform a calculation for estimated distance, duration and price of Tripool service. To make a calculation for Tripool service from our fareEstimator API, you need to provide the origin and destination with required number of customers. Note that the origin and the destination are both in form of [Gogole Place ID](google-place-id). Here is how the API will work for you.
 
