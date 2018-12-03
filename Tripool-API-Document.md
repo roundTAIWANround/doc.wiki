@@ -210,6 +210,16 @@ response:
 }
 ```
 
+#### How to generate url
+
+Contact the `name` of from [Place](#Place) and to [Place](#Place) followed by the hex string you obtain with slashes for the targetting link to Tripool website:
+
+##### Example
+
+```
+https://www.tripool.app/zh-TW/Fengjia%20Night%20Market/Ximending/d8f9415fdf2ba9c4
+```
+
 ## Types
 
 ### FareEstimator
