@@ -144,7 +144,7 @@ response:
 
 | Argument | Type    | Description                                                                                                                                                             |
 | -------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| input    | String! | translate `from`([Place](#Place)), `to`([Place](#Place)) and ．`people` data to string for querying url. Note that `id` of [Place](#Place) type should not be included. |
+| input    | String! | translate `from`([Place](#Place)), `to`([Place](#Place)) and `people` data to string for querying url. Note that `id` of [Place](#Place) type should not be included. |
 
 #### Example
 
