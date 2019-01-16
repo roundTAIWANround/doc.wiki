@@ -6,8 +6,8 @@ The Tripool API allows you to perform a calculation for estimated distance, dura
 
 - Endpoint - `https://api.tripool.app`
 - Headers
-  - `Content-Type: application/json`
-  - `Authorization: Basic [SECRET]`
+  - `Authorization` - `Basic [SECRET]`
+  - `Accept-Language` - supported langauges: zh-TW, en, ja, zh-CN, ko, th, vi, id, ru
 
 ## `GET /v1/fare_esitmator`
 
@@ -33,18 +33,22 @@ The Tripool API allows you to perform a calculation for estimated distance, dura
 ### Example
 
 ```
-curl -H "Authorization: Basic $AUTH" \
+AUTH='AUTH'
+ORIGIN='ChIJP87uChmRbjQREFRVa9-5dYE'
+DEST='ChIJk0fFLBiabjQR8TyhhaHdCbg'
+
+curl -H "Authorization: Basic $AUTH" -H 'Accept-Language: zh-TW' \
   "https://api.tripool.app/v1/fare_esitmator?origin=$ORIGIN&destination=$DEST&number_of_people=2"
 ```
 
 ```json
 {
-  "meters": 123,
-  "seconds": 456,
-  "price":789,
-  "numberOfCarryOn": 1,
-  "numberOfLuggage": 2,
-  "link": "LINK",
+  "meters": 10304,
+  "seconds": 989,
+  "price": 1521,
+  "number_of_carryon": 2,
+  "number_of_luggage": 2,
+  "link": "https://www.tripool.app/zh-TW/search/%E6%B0%B4%E4%B8%8A%E9%84%89%E5%85%AC%E6%89%80/%E5%98%89%E7%BE%A9%E7%AB%99/80d21b74745226fe"
 }
 ```
 
@@ -53,4 +57,3 @@ curl -H "Authorization: Basic $AUTH" \
 - [Google Place ID][google-place-id]
 
 [google-place-id]: https://developers.google.com/places/place-id
-[graph-ql]: https://graphql.org/
