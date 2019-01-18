@@ -1,6 +1,6 @@
 # Tripool API Document
 
-The Tripool API allows you to perform a calculation for estimated distance, duration and price of Tripool service. To make a calculation for Tripool service from our fareEstimator API, you need to provide the origin and destination with required number of customers. Note that the origin and the destination are both in form of [Gogole Place ID](google-place-id). Here is how the API will work for you.
+The Tripool API allows you to perform a calculation for estimated distance, duration and price of Tripool service. To make a calculation for Tripool service from our fareEstimator API, you need to provide the origin and destination with required number of customers. Note that the origin and the destination are both in form of [Gogole Place ID][google-place-id]. Here is how the API will work for you.
 
 ## HTTP Request Requirements
 
@@ -33,7 +33,7 @@ The Tripool API allows you to perform a calculation for estimated distance, dura
 ### Example
 
 ```
-AUTH='AUTH'
+AUTH='[SECRET]'
 ORIGIN='ChIJP87uChmRbjQREFRVa9-5dYE'
 DEST='ChIJk0fFLBiabjQR8TyhhaHdCbg'
 
