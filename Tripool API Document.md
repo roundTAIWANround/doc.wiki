@@ -37,8 +37,11 @@ AUTH='[SECRET]'
 ORIGIN='ChIJP87uChmRbjQREFRVa9-5dYE'
 DEST='ChIJk0fFLBiabjQR8TyhhaHdCbg'
 
-curl -H "Authorization: Basic $AUTH" -H 'Accept-Language: zh-TW' \
-  "https://api.tripool.app/v1/fare_esitmator?origin=$ORIGIN&destination=$DEST&number_of_people=2"
+curl \
+  -H "Authorization: Basic $AUTH" \
+  -H 'Accept-Language: zh-TW' \
+  "https://api.tripool.app/v1/fare_esitmator?\
+origin=$ORIGIN&destination=$DEST&number_of_people=2"
 ```
 
 ```json
